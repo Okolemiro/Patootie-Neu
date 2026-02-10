@@ -129,13 +129,16 @@
     }
 
     #noBtn {
-      position: relative;
+      position: fixed;
+      top: 0;
+      left: 0;
       background: var(--no);
       color: var(--no-text);
       border: 2px solid #f6a4c2;
       box-shadow: 0 8px 16px rgba(150, 53, 87, 0.2);
+      z-index: 4;
       transition: transform 140ms ease;
-      will-change: transform;
+      will-change: left, top, transform;
     }
 
     #noBtn:hover {
@@ -311,7 +314,7 @@
         const x = event.clientX || window.innerWidth / 2;
         const y = event.clientY || window.innerHeight / 2;
 
-        message.innerHTML = '<strong>Yaaay! 💖</strong>Wir sind jetzt Valentinspatooties! ';
+        message.innerHTML = '<strong>Yaaay! 💖</strong>Du hast gerade mein Herz zum Schmelzen gebracht. Danke, dass du mein Valentine bist! ✨';
         heartBurst(x, y);
 
         noBtn.style.display = 'none';
